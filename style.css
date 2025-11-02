@@ -1,0 +1,210 @@
+   :root {
+      --accent: #0b5e6f;
+      --accent-2: #0f9b8e;
+      --card: #ffffffee;
+      --glass: rgba(255, 255, 255, 0.08);
+      --text: #0b2630;
+      --gold: rgb(255, 230, 0);
+      --green: #25D366;
+    }
+
+    @font-face {
+      font-family: 'aslamfont';
+      src: url(./AslamAslam.ttf);
+    }
+
+    @font-face {
+      font-family: 'jameelfont';
+      src: url(./JameelNooriNastaleeqRegular.ttf);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'jameelfont', 'Noto Sans Arabic', sans-serif;
+      background: linear-gradient(135deg, #071426 0%, #08323f 40%, #0f9b8e 100%);
+      color: var(--text);
+      padding: 1rem;
+    }
+
+    .post-card {
+      width: 100%;
+      max-width: 900px;
+      border-radius: 18px;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+      box-shadow: 0 10px 30px rgba(2, 12, 27, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(6px);
+      padding: 1.5rem;
+    }
+
+    .header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.6rem;
+      text-align: center;
+    }
+
+    .newses {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .news1 {
+      color: azure;
+      font-size: clamp(1.2rem, 4vw, 1.8rem);
+      font-family: 'jameelfont';
+    }
+
+    .news2 {
+      border-bottom: 3px dashed rgb(250, 162, 0);
+      width: 80%;
+      margin: 0.4rem auto;
+    }
+
+    .main-heading {
+      background: linear-gradient(135deg, #071426 0%, #08323f 40%, #0f9b8e 100%);
+      color: var(--gold);
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      border: 1px solid rgb(250, 162, 0);
+      font-family: 'aslamfont';
+      word-spacing: 3px;
+      font-size: clamp(1.1rem, 4vw, 1.8rem);
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .main-heading span {
+      font-size: clamp(0.9rem, 3vw, 1.2rem);
+      font-family: 'jameelfont';
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.2rem;
+      margin-top: 1rem;
+      text-align: center;
+    }
+
+    .content-para p {
+      color: white;
+      border-bottom: 3px dashed rgb(250, 162, 0);
+      padding-bottom: 0.5rem;
+      font-family: 'jameelfont';
+      font-size: clamp(1.1rem, 4vw, 1.5rem);
+      word-spacing: 3px;
+    }
+
+    .content-para2, .content-para3 {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .sub-content1 p {
+      font-family: 'jameelfont';
+      color: white;
+      font-size: clamp(1.1rem, 4.2vw, 1.5rem);
+      font-weight: 500;
+    }
+
+    .sub-content2 {
+      background: linear-gradient(135deg, #071426 0%, #08323f 40%, #0f9b8e 100%);
+      color: var(--gold);
+      padding: 0.4rem 0.8rem;
+      border-radius: 5px;
+      border: 1px solid rgb(250, 162, 0);
+      font-family: 'aslamfont';
+      font-size: clamp(0.9rem, 3.5vw, 1.1rem);
+      word-spacing: 3px;
+    }
+
+    /* Footer Contact */
+    .footer {
+      margin-top: 1.5rem;
+      text-align: center;
+    }
+
+    .contact {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .contact a {
+      text-decoration: none;
+      font-family: 'jameelfont';
+      font-size: clamp(1rem, 3.8vw, 1.3rem);
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: white;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .contact a:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .whatsapp {
+      color: var(--green);
+      font-weight: bold;
+    }
+
+    .phone {
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    @media (max-width: 480px) {
+      .post-card {
+        padding: 1rem;
+      }
+
+      .main-heading {
+        padding: 0.8rem;
+      }
+
+      .content-para p {
+        border-width: 2px;
+      }
+
+      .news1 {
+        font-size: 1.4rem;
+      }
+
+      .sub-content1 p {
+        font-size: 1.4rem;
+      }
+
+      .contact a {
+        padding: 0.6rem 1rem;
+      }
+    }
